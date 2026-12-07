@@ -1,4 +1,4 @@
-export { TOURNAMENT_LIVE, TOURNAMENT_MODE_ENABLED, CUP_MIN, CUP_MAX, TABLE_CAP } from "./flags.ts";
+export { TOURNAMENT_LIVE, TOURNAMENT_MODE_ENABLED, CUP_MIN, CUP_MAX, TABLE_CAP, TOURNAMENT_DEMO, DEMO_FILL } from "./flags.ts";
 export {
   DEFAULT_CUP_AUDIO,
   DEFAULT_CUP_FLOW,
@@ -55,3 +55,10 @@ export {
 } from "./engine.ts";
 export { parseTournament } from "./wire.ts";
 export { boardFromSnapshot, openTable, type CupBoardCard } from "./tables.ts";
+export {
+  demoRanking,
+  padDemoPlayers,
+  simulateFullTournament,
+  stepDemoTournament,
+  type DemoStep,
+} from "./demo.ts";
